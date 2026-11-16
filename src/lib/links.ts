@@ -13,6 +13,10 @@ export const CALENDLY_URL =
 // country code + digits only.
 export const WHATSAPP_URL = "https://wa.me/61412864050";
 
+// The free 10-point checklist (lead magnet). Its landing page, form, CRM
+// workflow and PDF delivery are the client's own setup, not this site's.
+export const CHECKLIST_URL = "https://visit.vrsrealinvest.com.au/10-factors-guide";
+
 // Social profiles supplied by the client (27 Oct), tracking parameters
 // removed. Facebook is the page its share link resolves to. LinkedIn is
 // Sudhesh's personal profile; Instagram is his @vrsrealinvest account.

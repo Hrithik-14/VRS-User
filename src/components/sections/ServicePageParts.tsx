@@ -187,7 +187,9 @@ export function LeadList({
 
 // A real HTML table in a labelled, keyboard-scrollable region: on phones it
 // scrolls sideways inside the region (never the page) and the first column
-// stays in view. The first cell of each row is its row header.
+// stays in view. The first cell of each row is its row header. `relative` makes
+// the region the containing block of the links' absolutely positioned sr-only
+// text, so that text is clipped here instead of widening the page on phones.
 export function DataTable({
   id,
   caption,
@@ -210,7 +212,7 @@ export function DataTable({
       role="region"
       aria-labelledby={id}
       tabIndex={0}
-      className="mt-5 overflow-x-auto rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] focus-visible:outline-2 focus-visible:outline-[var(--primary-gold)]"
+      className="relative mt-5 overflow-x-auto rounded-2xl border border-[var(--card-border)] bg-[var(--card-bg)] focus-visible:outline-2 focus-visible:outline-[var(--primary-gold)]"
     >
       <table className={`w-full border-collapse text-left text-sm ${minWidth}`}>
         <caption id={id} className="sr-only">

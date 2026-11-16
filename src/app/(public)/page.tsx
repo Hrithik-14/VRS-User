@@ -5,7 +5,8 @@ import TeamSection from "@/components/sections/TeamSection";
 import NationwideCoverage from "@/components/sections/NationwideCoverage";
 import Link from "next/link";
 import BookingLabel from "@/components/ui/BookingLabel";
-import { BOOKING_URL, WHATSAPP_URL } from "@/lib/links";
+import { ExternalLink } from "@/components/sections/ServicePageParts";
+import { BOOKING_URL, CHECKLIST_URL, WHATSAPP_URL } from "@/lib/links";
 import {
   getDiscoverVideo,
   getSecuredProperties,
@@ -141,6 +142,10 @@ export default async function HomePage() {
             values and a building’s condition can all change after you buy. So
             we show you what we checked, what we found and anything we couldn’t
             confirm.
+          </p>
+          <p className={`mt-4 ${BODY}`}>
+            See the 10 factors we check in our{" "}
+            <ExternalLink href={CHECKLIST_URL}>free checklist</ExternalLink>.
           </p>
         </div>
       </section>

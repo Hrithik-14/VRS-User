@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { requirePreview } from "@/lib/preview";
+import { CHECKLIST_URL } from "@/lib/links";
 import {
   BulletList,
   ClosingBlock,
@@ -265,6 +266,10 @@ export default function InterstateBuyersAgentPage() {
             These checks reduce risk but can’t remove it. Data dates, rents move
             and an inspection can miss a hidden defect. We tell you what we
             couldn’t verify, so you decide with the evidence in front of you.
+          </Para>
+          <Para>
+            Comparing suburbs in another state? Use our{" "}
+            <ExternalLink href={CHECKLIST_URL}>free 10-point checklist</ExternalLink>.
           </Para>
         </Section>
 

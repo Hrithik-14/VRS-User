@@ -1,15 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import BookingLabel from "@/components/ui/BookingLabel";
-import { BOOKING_URL, WHATSAPP_URL } from "@/lib/links";
+import { ExternalLink } from "@/components/sections/ServicePageParts";
+import { BOOKING_URL, CHECKLIST_URL, WHATSAPP_URL } from "@/lib/links";
 
 // Copy: Page Copy v2 §2, plus the intro sentence from the client's 26 Oct
 // review; the session wording, step 6, the SMSF line and the FAQs follow
 // Page Copy v3 §2. Left off until Sudhesh confirms them: buyer-only
 // representation, the $350K–$700K range, off-market sourcing, auction
-// bidding and who pays third-party providers. The 10 factors guide link, the
-// property cards and the testimonials wait for a live guide page and
-// client-approved data.
+// bidding and who pays third-party providers. The property cards and the
+// testimonials wait for client-approved data.
 const TITLE = "Investment Property Buyer’s Agent Australia | VRS Realinvest";
 const DESCRIPTION =
   "Research-led buyer’s agent for investment property across Australia: buying brief, research, sourcing, due diligence and negotiation. Schedule a One-on-One Strategy Session.";
@@ -292,6 +292,11 @@ export default function InvestmentPropertyBuyersAgentPage() {
               hidden defects. We show you the source and date of the data we used
               and anything we couldn’t verify, so you decide with the evidence in
               front of you.
+            </p>
+            <p className={`mt-5 ${BODY}`}>
+              Our{" "}
+              <ExternalLink href={CHECKLIST_URL}>free 10-point checklist</ExternalLink>{" "}
+              explains each check in more detail.
             </p>
           </section>
 
